@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nicky Store LTD — Premium fashion, footwear, luxury bags, Swiss-inspired watches, fine jewellery, next-gen gaming & home essentials. Shop Smart, Live Better.">
+  <title>Nicky Store LTD — Shop Smart, Live Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store Promotions">
+    <div class="container announcement-inner">
+      <div class="announcement-item">
+        <img src="shopping-cart-2-line.png" alt="" width="16" height="16" class="icon-invert">
+        <p id="announcementText">Free Express UK Delivery on orders over <strong>&pound;50</strong> &bull; Use code <strong>NICKY10</strong> for 10% off</p>
+      </div>
+      <div class="announcement-meta">
+        <span>Trusted Store</span>
+        <span>&bull;</span>
+        <span>24h Dispatch</span>
+        <span>&bull;</span>
+        <span>30-Day Returns</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Nicky Store LTD Home">
+        <img src="ASRC8410.PNG" alt="Nicky Store LTD Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Nicky Store <span>LTD</span></span>
+          <span class="brand-tagline">Shop Smart, Live Better</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#categories" class="nav-link">Departments</a></li>
+          <li><a href="#shop" class="nav-link">Catalog</a></li>
+          <li><a href="#lookbook" class="nav-link">Lookbook</a></li>
+          <li><a href="#deal" class="nav-link">Deals</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="header-search" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search 67 items... (/)" aria-label="Search products">
+          <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+        </div>
+
+        <button type="button" class="icon-action-btn" id="openWishlistBtn" aria-label="Open Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open Shopping Bag">
+          <img src="shopping-bag-line.png" alt="" width="19" height="19">
+          <span class="cart-label">Bag</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-pill">
+            <span class="pill-dot"></span>
+            Flagship 2026 Collection &bull; 67 Curated Essentials
+          </span>
+          <h1>
+            Elevate Your <span class="serif-accent">Style</span>, Tech &amp; Everyday Living.
+          </h1>
+          <p>
+            Welcome to <strong>Nicky Store LTD</strong> — your premier destination for tailored streetwear, statement footwear,
+            designer-inspired bags, luxury timepieces, next-gen PlayStation gaming, and dependable home appliances.
+          </p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn btn-primary">Explore Full Catalog &rarr;</a>
+            <a href="#deal" class="btn btn-outline">Today's Flash Deal</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>10k+</strong>
+              <span>Happy Shoppers</span>
+            </div>
+            <div>
+              <strong>4.9 <img src="star-fill.png" alt="star" class="inline-star"></strong>
+              <span>Verified Rating</span>
+            </div>
+            <div>
+              <strong>67</strong>
+              <span>Curated Products</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>Express Dispatch</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bento reveal">
+          <div class="bento-card bento-tall" data-quick-name="Black Leather Moto Jacket">
+            <img src="jacket.JPG" alt="Classic Black Leather Moto Jacket">
+            <div class="bento-overlay">
+              <span class="bento-badge">Bestseller</span>
+              <div class="bento-meta">
+                <strong>Black Leather Moto Jacket</strong>
+                <span>&pound;68.00 &bull; Quick View</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card" data-quick-name="Ice-Blue Fluted Steel Watch">
+            <img src="watch 2.JPG" alt="Ice-Blue Fluted Bezel Steel Watch">
+            <div class="bento-overlay">
+              <span class="bento-badge badge-gold">Luxury</span>
+              <div class="bento-meta">
+                <strong>Ice-Blue Fluted Watch</strong>
+                <span>&pound;125.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card" data-quick-name="PlayStation 5 Pro Finned Edition">
+            <img src="ps3.JPG" alt="PlayStation 5 Pro Edition">
+            <div class="bento-overlay">
+              <span class="bento-badge">Next-Gen</span>
+              <div class="bento-meta">
+                <strong>PS5 Pro Edition</strong>
+                <span>&pound;599.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card bento-wide" data-quick-name="Black Saddle Crossbody Bag">
+            <img src="bag F2.JPG" alt="Black Saddle Crossbody Bag">
+            <div class="bento-overlay">
+              <div class="bento-meta">
+                <strong>Saddle Crossbody Bag</strong>
+                <span>&pound;84.00 &bull; View Piece</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Pillars -->
+    <section class="trust-strip" aria-label="Store Guarantees">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#10003;</span>
+          <div>
+            <h3>Quality Inspected</h3>
+            <p>Every item verified before dispatch</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#9889;</span>
+          <div>
+            <h3>Express Delivery</h3>
+            <p>Free UK shipping over &pound;50</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#9733;</span>
+          <div>
+            <h3>Fair Everyday Pricing</h3>
+            <p>Direct-value deals across 6 departments</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">&#128274;</span>
+          <div>
+            <h3>30-Day Easy Returns</h3>
+            <p>Protected checkout &amp; friendly support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Departments -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Browse by Department</span>
+          <h2>Shop Our Six Signature Worlds</h2>
+          <p class="section-sub">Select a department below to jump straight into curated essentials.</p>
+        </div>
+
+        <div class="category-grid">
+          <a href="#shop" class="category-card reveal" data-jump-filter="fashion">
+            <img src="hoddie male.JPG" alt="Fashion and Apparel">
+            <div class="category-overlay">
+              <span class="cat-count">19 Items</span>
+              <h3>Fashion &amp; Apparel</h3>
+              <span>Tees, Tracksuits, Denim &amp; Jackets &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card reveal" data-jump-filter="footwear">
+            <img src="shoe6.JPG" alt="Sneakers and Heels">
+            <div class="category-overlay">
+              <span class="cat-count">11 Items</span>
+              <h3>Footwear</h3>
+              <span>Performance Sneakers &amp; Evening Heels &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card reveal" data-jump-filter="bags">
+            <img src="bag F3.JPG" alt="Luxury Handbags">
+            <div class="category-overlay">
+              <span class="cat-count">3 Items</span>
+              <h3>Luxury Bags</h3>
+              <span>Canvas Totes, Saddles &amp; Monograms &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card reveal" data-jump-filter="watches">
+            <img src="watch 4.JPG" alt="Watches and Fine Jewellery">
+            <div class="category-overlay">
+              <span class="cat-count">14 Items</span>
+              <h3>Watches &amp; Jewellery</h3>
+              <span>Timepieces, Cuffs &amp; Ring Suites &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card reveal" data-jump-filter="gaming">
+            <img src="IMG_1527 - Copy - Copy.JPG" alt="Gaming Consoles and Audio">
+            <div class="category-overlay">
+              <span class="cat-count">17 Items</span>
+              <h3>Gaming &amp; Audio</h3>
+              <span>PS5 Consoles, Handhelds &amp; Headsets &rarr;</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card reveal" data-jump-filter="home">
+            <img src="IMG_1506.JPG" alt="Home and Living Appliances">
+            <div class="category-overlay">
+              <span class="cat-count">3 Items</span>
+              <h3>Home &amp; Living</h3>
+              <span>Rapid Kettles &amp; Smart Cooling Fans &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Dual Spotlight Banners (Uses image1.jpg & IMG_1479.JPG) -->
+    <section class="section-tight" aria-label="Editorial Spotlights">
+      <div class="container editorial-grid">
+        <article class="editorial-card editorial-dark reveal" style="background-image: linear-gradient(120deg, rgba(10, 14, 24, 0.88), rgba(15, 23, 42, 0.65)), url('image1.jpg');">
+          <div class="editorial-copy">
+            <span class="eyebrow eyebrow-light">Audio &amp; Play</span>
+            <h3>Studio Sound &amp; Next-Gen Consoles</h3>
+            <p>Experience crisp spatial acoustics and 4K console gaming engineered for marathon sessions.</p>
+            <a href="#shop" class="btn btn-light" data-jump-filter="gaming">Shop Gaming &amp; Audio &rarr;</a>
+          </div>
+          <div class="editorial-media">
+            <img src="IMG_1529 - Copy - Copy.JPG" alt="Minimalist Studio Wireless Headphones">
+          </div>
+        </article>
+
+        <article class="editorial-card editorial-sky reveal" style="background-image: linear-gradient(120deg, rgba(14, 116, 194, 0.85), rgba(37, 99, 235, 0.68)), url('IMG_1479.JPG');">
+          <div class="editorial-copy">
+            <span class="eyebrow eyebrow-light">Precision Craft</span>
+            <h3>Statement Timepieces &amp; Outerwear</h3>
+            <p>Tailored silhouettes paired with fluted-bezel watches and sterling wristwear.</p>
+            <a href="#shop" class="btn btn-light" data-jump-filter="watches">Explore Watches &rarr;</a>
+          </div>
+          <div class="editorial-media">
+            <img src="watch 5.JPG" alt="Two-Tone Sunburst Slate Steel Watch">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Full Product Catalog -->
+    <section class="section section-alt" id="shop">
+      <div class="container">
+        <div class="shop-header reveal">
+          <div>
+            <span class="eyebrow">Complete Storefront</span>
+            <h2>All Curated Products</h2>
+          </div>
+
+          <div class="shop-controls">
+            <div class="sort-wrap">
+              <label for="sortSelect">Sort by</label>
+              <select id="sortSelect" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Top Rated</option>
+                <option value="name-asc">Name: A &ndash; Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter products by department">
+          <button type="button" class="filter-btn active" data-filter="all">All <span class="filter-count" data-count="all">67</span></button>
+          <button type="button" class="filter-btn" data-filter="fashion">Fashion <span class="filter-count" data-count="fashion">19</span></button>
+          <button type="button" class="filter-btn" data-filter="footwear">Footwear <span class="filter-count" data-count="footwear">11</span></button>
+          <button type="button" class="filter-btn" data-filter="bags">Bags <span class="filter-count" data-count="bags">3</span></button>
+          <button type="button" class="filter-btn" data-filter="watches">Watches &amp; Jewellery <span class="filter-count" data-count="watches">14</span></button>
+          <button type="button" class="filter-btn" data-filter="gaming">Gaming &amp; Audio <span class="filter-count" data-count="gaming">17</span></button>
+          <button type="button" class="filter-btn" data-filter="home">Home &amp; Living <span class="filter-count" data-count="home">3</span></button>
+        </div>
+
+        <div class="catalog-status-bar">
+          <p id="catalogStatus">Showing <strong>67</strong> of <strong>67</strong> products</p>
+          <button type="button" class="reset-filters-btn" id="resetFiltersBtn" hidden>Reset Filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Products dynamically rendered by index.js -->
+        </div>
+
+        <div class="empty-catalog" id="emptyCatalog" hidden>
+          <h3>No matching items found</h3>
+          <p>Try another keyword or clear your active department filter.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Style Lookbook Strip -->
+    <section class="section" id="lookbook">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">2026 Editorial Lookbook</span>
+          <h2>Styled on Model — Ready to Wear</h2>
+          <p class="section-sub">Click any look below to inspect sizing, details, and add straight to your bag.</p>
+        </div>
+
+        <div class="lookbook-grid">
+          <button type="button" class="lookbook-card reveal" data-quick-name="Sand Stone Harrington Zip Jacket">
+            <img src="human jacket.JPG" alt="Model wearing Sand Stone Harrington Zip Jacket" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Sand Harrington Edit</strong>
+              <span>&pound;58.00 &bull; Shop Look</span>
+            </div>
+          </button>
+
+          <button type="button" class="lookbook-card reveal" data-quick-name="Essential Oversized White Tee">
+            <img src="IMG_1424.JPG" alt="Model wearing Essential Oversized White Tee" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Studio Core White Tee</strong>
+              <span>&pound;16.00 &bull; Shop Look</span>
+            </div>
+          </button>
+
+          <button type="button" class="lookbook-card reveal" data-quick-name="Olive-Wash Wide-Leg Baggy Jeans">
+            <img src="human baggy.JPG" alt="Model wearing Olive-Wash Wide-Leg Baggy Jeans" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Wide-Leg Olive Denim</strong>
+              <span>&pound;42.00 &bull; Shop Look</span>
+            </div>
+          </button>
+
+          <button type="button" class="lookbook-card reveal" data-quick-name="Charcoal Fleece Tracksuit Set">
+            <img src="hoddie male.JPG" alt="Model wearing Charcoal Fleece Tracksuit Set" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Charcoal Heavy Fleece</strong>
+              <span>&pound;48.00 &bull; Shop Look</span>
+            </div>
+          </button>
+
+          <button type="button" class="lookbook-card reveal" data-quick-name="Ice-Wash Loose Carpenter Jeans">
+            <img src="IMG_1437 - Copy - Copy - Copy - Copy - Copy - Copy.JPG" alt="Model wearing Ice-Wash Loose Carpenter Jeans" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Ice-Wash Relaxed Fit</strong>
+              <span>&pound;39.00 &bull; Shop Look</span>
+            </div>
+          </button>
+
+          <button type="button" class="lookbook-card reveal" data-quick-name="Relaxed Drop-Shoulder White Tee">
+            <img src="IMG_1425.JPG" alt="Model wearing Relaxed Drop-Shoulder White Tee" loading="lazy">
+            <div class="lookbook-caption">
+              <strong>Drop-Shoulder Minimal Tee</strong>
+              <span>&pound;18.00 &bull; Shop Look</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Deal Spotlight with Countdown & Angle Switcher -->
+    <section class="deal-banner" id="deal">
+      <div class="container deal-grid">
+        <div class="deal-showcase reveal">
+          <div class="deal-image">
+            <img src="ps 1.JPG" alt="PlayStation Collector Console & Controller Bundle" id="dealMainImg">
+          </div>
+          <div class="deal-thumbs" aria-label="Switch deal preview image">
+            <button type="button" class="deal-thumb active" data-deal-img="ps 1.JPG" aria-label="View Classic Console Trio">
+              <img src="ps 1.JPG" alt="PlayStation Collector Trio">
+            </button>
+            <button type="button" class="deal-thumb" data-deal-img="ps2.JPG" aria-label="View PS5 DualSense Bundle">
+              <img src="ps2.JPG" alt="PS5 Console Bundle">
+            </button>
+            <button type="button" class="deal-thumb" data-deal-img="ps 4.JPG" aria-label="View Ambient Room Setup">
+              <img src="ps 4.JPG" alt="PS5 Ambient Blue Setup">
+            </button>
+            <button type="button" class="deal-thumb" data-deal-img="IMG_1537.JPG" aria-label="View Studio Setup">
+              <img src="IMG_1537.JPG" alt="PS5 Studio Setup">
+            </button>
+          </div>
+        </div>
+
+        <div class="deal-info reveal">
+          <span class="deal-tag">Limited Flash Offer &bull; Save &pound;50</span>
+          <h2>Next-Level PlayStation Gaming at Unbeatable Value</h2>
+          <p>
+            Upgrade your entertainment hub with our verified PlayStation Collector &amp; DualSense Bundle.
+            Quality-tested, backed by a 12-month Nicky Store LTD warranty, and dispatched within 24 hours.
+          </p>
+
+          <div class="countdown" aria-label="Offer expires in">
+            <div class="cd-box"><strong id="cdHours">11</strong><span>Hours</span></div>
+            <div class="cd-box"><strong id="cdMins">48</strong><span>Minutes</span></div>
+            <div class="cd-box"><strong id="cdSecs">30</strong><span>Seconds</span></div>
+          </div>
+
+          <div class="deal-price">
+            <strong>&pound;249.00</strong>
+            <del>&pound;299.00</del>
+            <span class="save-pill">17% OFF</span>
+          </div>
+
+          <div class="deal-actions">
+            <button type="button" class="btn btn-primary" id="claimDealBtn">
+              Claim Deal &mdash; Add to Bag &rarr;
+            </button>
+            <button type="button" class="btn btn-outline-light" data-quick-name="PlayStation Collector Console Bundle">
+              Inspect Specs
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, FAQ & Customer Reviews -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="ASRC8410.PNG" alt="Nicky Store LTD Official Brand Banner">
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">About Nicky Store LTD</span>
+          <h2>Shop Smart, Live Better &mdash; Every Single Day.</h2>
+          <p>
+            Nicky Store LTD unites contemporary streetwear, statement footwear, luxury handbags, Swiss-inspired timepieces,
+            gaming hardware, and dependable home essentials under one trusted storefront. Every piece is hand-checked for finish,
+            reliability, and everyday value.
+          </p>
+          <ul class="about-list">
+            <li>67 hand-selected items across 6 lifestyle departments</li>
+            <li>Transparent GBP pricing with free express delivery over &pound;50</li>
+            <li>Dedicated human support &amp; 30-day hassle-free returns</li>
+          </ul>
+
+          <!-- Interactive FAQ Accordion -->
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How fast does Nicky Store LTD deliver?</summary>
+              <p>Orders placed before 4:00 PM ship the same day. UK Express Delivery is free on all orders over &pound;50 (otherwise &pound;4.99).</p>
+            </details>
+            <details class="faq-item">
+              <summary>Are watches, bags &amp; gaming consoles covered by warranty?</summary>
+              <p>Yes! All electronics include a 12-month store warranty, and fashion, footwear, and accessories carry a 30-day return guarantee.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do I apply a discount code?</summary>
+              <p>Open your Shopping Bag and enter code <strong>NICKY10</strong> for 10% off or <strong>VIP20</strong> for 20% off your entire order.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <div class="container testimonials">
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt="">
+          </div>
+          <p>&ldquo;Ordered the black leather moto jacket and ice-blue fluted watch — both arrived next morning in pristine packaging. Unmatched quality!&rdquo;</p>
+          <strong>&mdash; Marcus T., London</strong>
+        </article>
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt="">
+          </div>
+          <p>&ldquo;The saddle crossbody bag and pointed gold-bit heels look straight out of a boutique. Sizing advice from support was spot on.&rdquo;</p>
+          <strong>&mdash; Amara K., Manchester</strong>
+        </article>
+        <article class="review-card reveal">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt=""><img src="star-fill.png" alt="">
+          </div>
+          <p>&ldquo;Grabbed the PS5 Slim bundle, wireless headset, and Hoffmans kettle in one checkout. Free express shipping and great pricing.&rdquo;</p>
+          <strong>&mdash; Daniel O., Birmingham</strong>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIP Club Newsletter & Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="vip-banner reveal">
+          <div>
+            <span class="eyebrow eyebrow-light">Nicky VIP Club</span>
+            <h3>Unlock 10% Off Your First Order</h3>
+            <p>Join our VIP list for early drops, restock alerts, and exclusive member promo codes.</p>
+          </div>
+          <form class="vip-form" id="vipForm">
+            <input type="email" id="vipEmail" placeholder="Enter your email address" required aria-label="VIP email address">
+            <button type="submit" class="btn btn-primary">Unlock Code</button>
+          </form>
+          <p class="vip-status" id="vipStatus" role="status"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Get In Touch</span>
+            <h2>Questions, Sizing or Wholesale?</h2>
+            <p>Reach out to the Nicky Store LTD team for product inquiries, order tracking, or bulk requests.</p>
+            <div class="contact-details">
+              <div class="contact-row"><strong>Email:</strong> <span>support@nickystoreltd.com</span></div>
+              <div class="contact-row"><strong>Hours:</strong> <span>Mon &ndash; Sat, 9:00 AM &ndash; 7:00 PM GMT</span></div>
+              <div class="contact-row"><strong>Location:</strong> <span>United Kingdom &bull; Nationwide &amp; Global Delivery</span></div>
+              <div class="contact-row"><strong>Promo Codes:</strong> <code>NICKY10</code> <span>(10% Off)</span> &bull; <code>VIP20</code> <span>(20% Off)</span></div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <h3>Send Us a Direct Message</h3>
+            <div class="form-row">
+              <input type="text" id="contactName" placeholder="Your Full Name" required>
+              <input type="email" id="contactEmail" placeholder="Your Email Address" required>
+            </div>
+            <input type="text" id="contactSubject" placeholder="Subject (e.g., Order Inquiry, Wholesale, Sizing)">
+            <textarea rows="4" id="contactMessage" placeholder="How can we help you today?" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message &rarr;</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="ASRC8410.PNG" alt="Nicky Store LTD" width="170">
+        <p>Your trusted destination for fashion, footwear, luxury bags, watches, jewellery, gaming, and home essentials. Shop Smart, Live Better.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Departments</a></li>
+          <li><a href="#shop">Shop All (67)</a></li>
+          <li><a href="#lookbook">2026 Lookbook</a></li>
+          <li><a href="#about">About &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Departments</h4>
+        <ul>
+          <li><a href="#shop" data-jump-filter="fashion">Fashion &amp; Apparel</a></li>
+          <li><a href="#shop" data-jump-filter="footwear">Sneakers &amp; Heels</a></li>
+          <li><a href="#shop" data-jump-filter="bags">Luxury Bags</a></li>
+          <li><a href="#shop" data-jump-filter="watches">Watches &amp; Jewellery</a></li>
+          <li><a href="#shop" data-jump-filter="gaming">Gaming &amp; Home Tech</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#contact">Contact Support</a></li>
+          <li><a href="#deal">Flash Console Deal</a></li>
+          <li><a href="#about">Delivery &amp; 30-Day Returns</a></li>
+          <li><a href="#contact">VIP Promo Codes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Nicky Store LTD. All rights reserved. &bull; Shop Smart, Live Better.</p>
+    </div>
+  </footer>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewBackdrop" hidden>
+    <div class="quick-modal" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button type="button" class="modal-close" id="qvCloseBtn" aria-label="Close Quick View">&times;</button>
+      <div class="qv-body">
+        <div class="qv-media">
+          <span class="qv-badge" id="qvBadge" hidden></span>
+          <img src="" alt="" id="qvImg">
+        </div>
+        <div class="qv-info">
+          <span class="product-cat" id="qvCategory"></span>
+          <h2 id="qvTitle"></h2>
+          <div class="qv-rating-row">
+            <div class="rating" id="qvStars"></div>
+            <span class="review-count" id="qvReviews"></span>
+          </div>
+          <div class="qv-price-row">
+            <strong class="qv-price" id="qvPrice"></strong>
+            <del class="qv-old-price" id="qvOldPrice" hidden></del>
+          </div>
+          <p class="qv-desc" id="qvDesc"></p>
+
+          <div class="qv-variants">
+            <span class="variant-label" id="qvVariantLabel">Select Option:</span>
+            <div class="variant-chips" id="qvVariantChips"></div>
+          </div>
+
+          <div class="qv-qty-row">
+            <span class="variant-label">Quantity:</span>
+            <div class="qty-stepper">
+              <button type="button" id="qvQtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span id="qvQtyVal">1</span>
+              <button type="button" id="qvQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <div class="qv-actions">
+            <button type="button" class="btn btn-primary full-width" id="qvAddBtn">Add to Bag</button>
+            <button type="button" class="btn btn-outline" id="qvWishBtn">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Wishlist Drawer -->
+  <div class="drawer-backdrop" id="wishlistBackdrop"></div>
+  <aside class="side-drawer" id="wishlistDrawer" aria-label="Saved Wishlist" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Saved Wishlist (<span id="wishlistDrawerCount">0</span>)</h3>
+      <button type="button" class="close-drawer" id="closeWishlistBtn" aria-label="Close Wishlist">&times;</button>
+    </div>
+    <div class="drawer-items" id="wishlistItems">
+      <p class="drawer-empty">Your wishlist is empty. Tap the heart icon on any item to save it here.</p>
+    </div>
+  </aside>
+
+  <!-- Slide-out Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="side-drawer" id="cartDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Shopping Bag (<span id="cartDrawerCount">0</span>)</h3>
+      <button type="button" class="close-drawer" id="closeCartBtn" aria-label="Close Shopping Bag">&times;</button>
+    </div>
+
+    <!-- Free Express Delivery Progress -->
+    <div class="shipping-meter">
+      <p id="shippingText">Add <strong>&pound;50.00</strong> more for <strong>Free Express Delivery</strong></p>
+      <div class="shipping-track"><div class="shipping-fill" id="shippingFill"></div></div>
+    </div>
+
+    <div class="drawer-items" id="cartItems">
+      <div class="drawer-empty-box">
+        <img src="shopping-cart-2-line.png" alt="" width="36" height="36">
+        <p>Your shopping bag is currently empty.</p>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <form class="promo-form" id="promoForm">
+        <input type="text" id="promoInput" placeholder="Promo code (NICKY10 or VIP20)" aria-label="Promo code">
+        <button type="submit">Apply</button>
+      </form>
+      <p class="promo-feedback" id="promoFeedback"></p>
+
+      <div class="cart-summary-rows">
+        <div><span>Subtotal</span><strong id="cartSubtotal">&pound;0.00</strong></div>
+        <div id="discountRow" hidden><span>Discount (<span id="promoCodeLabel"></span>)</span><strong id="cartDiscount">-&pound;0.00</strong></div>
+        <div><span>Express Delivery</span><strong id="cartShipping">&pound;0.00</strong></div>
+        <div class="cart-grand-total"><span>Total</span><strong id="cartTotal">&pound;0.00</strong></div>
+      </div>
+
+      <button type="button" class="btn btn-primary full-width" id="checkoutBtn">Proceed to Checkout &rarr;</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutBackdrop" hidden>
+    <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button type="button" class="modal-close" id="checkoutCloseBtn" aria-label="Close Checkout">&times;</button>
+      <div id="checkoutFormView">
+        <span class="eyebrow">Secure Checkout</span>
+        <h2 id="checkoutTitle">Complete Your Nicky Store LTD Order</h2>
+        <p class="checkout-sub">Order total: <strong id="checkoutSummaryTotal">&pound;0.00</strong> (<span id="checkoutSummaryItems">0 items</span>)</p>
+        <form id="checkoutForm" class="checkout-form">
+          <input type="text" id="chkName" placeholder="Full Name" required>
+          <input type="email" id="chkEmail" placeholder="Email for Receipt & Tracking" required>
+          <input type="text" id="chkAddress" placeholder="Delivery Street Address & Postcode" required>
+          <div class="form-row">
+            <input type="text" id="chkCity" placeholder="City" required>
+            <select id="chkMethod" aria-label="Payment method">
+              <option value="Card">Debit / Credit Card</option>
+              <option value="ApplePay">Apple Pay / Google Pay</option>
+              <option value="PayPal">PayPal Express</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Confirm &amp; Pay &rarr;</button>
+        </form>
+      </div>
+      <div id="checkoutSuccessView" class="checkout-success" hidden>
+        <div class="success-check">&#10003;</div>
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for shopping with <strong>Nicky Store LTD</strong>.</p>
+        <p class="order-ref">Order Reference: <strong id="orderRefCode">#NSL-2026-0001</strong></p>
+        <p class="muted-note">A confirmation summary has been prepared for your delivery.</p>
+        <button type="button" class="btn btn-primary full-width" id="doneCheckoutBtn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
