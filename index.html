@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Nicky Store LTD — Premium fashion, footwear, luxury bags, Swiss-inspired watches, fine jewellery, next-gen gaming & home essentials. Shop Smart, Live Better.">
   <title>Nicky Store LTD — Shop Smart, Live Better</title>
+  <link rel="icon" type="image/png" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -32,7 +33,7 @@
   <header class="site-header" id="siteHeader">
     <div class="container nav-inner">
       <a href="#home" class="brand" aria-label="Nicky Store LTD Home">
-        <img src="ASRC8410.PNG" alt="Nicky Store LTD Logo" class="brand-logo">
+        <img src="logo.png" alt="Nicky Store LTD Logo" class="brand-logo">
         <div class="brand-text">
           <span class="brand-name">Nicky Store <span>LTD</span></span>
           <span class="brand-tagline">Shop Smart, Live Better</span>
@@ -52,14 +53,16 @@
       </nav>
 
       <div class="nav-actions">
-        <div class="header-search" role="search">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
-          </svg>
+        <form class="header-search" id="headerSearchForm" role="search">
+          <button type="submit" class="search-submit-btn" id="headerSearchBtn" aria-label="Search products">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </button>
           <input type="search" id="searchInput" placeholder="Search 67 items... (/)" aria-label="Search products">
           <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
-        </div>
+        </form>
 
         <button type="button" class="icon-action-btn" id="openWishlistBtn" aria-label="Open Wishlist">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -124,8 +127,8 @@
         </div>
 
         <div class="hero-bento reveal">
-          <div class="bento-card bento-tall" data-quick-name="Black Leather Moto Jacket">
-            <img src="jacket.JPG" alt="Classic Black Leather Moto Jacket">
+          <div class="bento-card bento-tall" role="button" tabindex="0" data-quick-name="Black Leather Moto Jacket">
+            <img src="jacket.jpg" alt="Classic Black Leather Moto Jacket">
             <div class="bento-overlay">
               <span class="bento-badge">Bestseller</span>
               <div class="bento-meta">
@@ -135,8 +138,8 @@
             </div>
           </div>
 
-          <div class="bento-card" data-quick-name="Ice-Blue Fluted Steel Watch">
-            <img src="watch 2.JPG" alt="Ice-Blue Fluted Bezel Steel Watch">
+          <div class="bento-card" role="button" tabindex="0" data-quick-name="Ice-Blue Fluted Steel Watch">
+            <img src="watch-2.jpg" alt="Ice-Blue Fluted Bezel Steel Watch">
             <div class="bento-overlay">
               <span class="bento-badge badge-gold">Luxury</span>
               <div class="bento-meta">
@@ -146,8 +149,8 @@
             </div>
           </div>
 
-          <div class="bento-card" data-quick-name="PlayStation 5 Pro Finned Edition">
-            <img src="ps3.JPG" alt="PlayStation 5 Pro Edition">
+          <div class="bento-card" role="button" tabindex="0" data-quick-name="PlayStation 5 Pro Finned Edition">
+            <img src="ps-3.jpg" alt="PlayStation 5 Pro Edition">
             <div class="bento-overlay">
               <span class="bento-badge">Next-Gen</span>
               <div class="bento-meta">
@@ -157,8 +160,8 @@
             </div>
           </div>
 
-          <div class="bento-card bento-wide" data-quick-name="Black Saddle Crossbody Bag">
-            <img src="bag F2.JPG" alt="Black Saddle Crossbody Bag">
+          <div class="bento-card bento-wide" role="button" tabindex="0" data-quick-name="Black Saddle Crossbody Bag">
+            <img src="bag-f2.jpg" alt="Black Saddle Crossbody Bag">
             <div class="bento-overlay">
               <div class="bento-meta">
                 <strong>Saddle Crossbody Bag</strong>
@@ -215,7 +218,7 @@
 
         <div class="category-grid">
           <a href="#shop" class="category-card reveal" data-jump-filter="fashion">
-            <img src="hoddie male.JPG" alt="Fashion and Apparel">
+            <img src="hoodie-male.jpg" alt="Fashion and Apparel">
             <div class="category-overlay">
               <span class="cat-count">19 Items</span>
               <h3>Fashion &amp; Apparel</h3>
@@ -224,7 +227,7 @@
           </a>
 
           <a href="#shop" class="category-card reveal" data-jump-filter="footwear">
-            <img src="shoe6.JPG" alt="Sneakers and Heels">
+            <img src="shoe-6.jpg" alt="Sneakers and Heels">
             <div class="category-overlay">
               <span class="cat-count">11 Items</span>
               <h3>Footwear</h3>
@@ -233,7 +236,7 @@
           </a>
 
           <a href="#shop" class="category-card reveal" data-jump-filter="bags">
-            <img src="bag F3.JPG" alt="Luxury Handbags">
+            <img src="bag-f3.jpg" alt="Luxury Handbags">
             <div class="category-overlay">
               <span class="cat-count">3 Items</span>
               <h3>Luxury Bags</h3>
@@ -242,7 +245,7 @@
           </a>
 
           <a href="#shop" class="category-card reveal" data-jump-filter="watches">
-            <img src="watch 4.JPG" alt="Watches and Fine Jewellery">
+            <img src="watch-4.jpg" alt="Watches and Fine Jewellery">
             <div class="category-overlay">
               <span class="cat-count">14 Items</span>
               <h3>Watches &amp; Jewellery</h3>
@@ -251,7 +254,7 @@
           </a>
 
           <a href="#shop" class="category-card reveal" data-jump-filter="gaming">
-            <img src="IMG_1527 - Copy - Copy.JPG" alt="Gaming Consoles and Audio">
+            <img src="img-1527.jpg" alt="Gaming Consoles and Audio">
             <div class="category-overlay">
               <span class="cat-count">17 Items</span>
               <h3>Gaming &amp; Audio</h3>
@@ -260,7 +263,7 @@
           </a>
 
           <a href="#shop" class="category-card reveal" data-jump-filter="home">
-            <img src="IMG_1506.JPG" alt="Home and Living Appliances">
+            <img src="img-1506.jpg" alt="Home and Living Appliances">
             <div class="category-overlay">
               <span class="cat-count">3 Items</span>
               <h3>Home &amp; Living</h3>
@@ -271,7 +274,7 @@
       </div>
     </section>
 
-    <!-- Editorial Dual Spotlight Banners (Uses image1.jpg & IMG_1479.JPG) -->
+    <!-- Editorial Dual Spotlight Banners (Uses image1.jpg & img-1479.jpg) -->
     <section class="section-tight" aria-label="Editorial Spotlights">
       <div class="container editorial-grid">
         <article class="editorial-card editorial-dark reveal" style="background-image: linear-gradient(120deg, rgba(10, 14, 24, 0.88), rgba(15, 23, 42, 0.65)), url('image1.jpg');">
@@ -282,11 +285,11 @@
             <a href="#shop" class="btn btn-light" data-jump-filter="gaming">Shop Gaming &amp; Audio &rarr;</a>
           </div>
           <div class="editorial-media">
-            <img src="IMG_1529 - Copy - Copy.JPG" alt="Minimalist Studio Wireless Headphones">
+            <img src="img-1529.jpg" alt="Minimalist Studio Wireless Headphones">
           </div>
         </article>
 
-        <article class="editorial-card editorial-sky reveal" style="background-image: linear-gradient(120deg, rgba(14, 116, 194, 0.85), rgba(37, 99, 235, 0.68)), url('IMG_1479.JPG');">
+        <article class="editorial-card editorial-sky reveal" style="background-image: linear-gradient(120deg, rgba(14, 116, 194, 0.85), rgba(37, 99, 235, 0.68)), url('img-1479.jpg');">
           <div class="editorial-copy">
             <span class="eyebrow eyebrow-light">Precision Craft</span>
             <h3>Statement Timepieces &amp; Outerwear</h3>
@@ -294,7 +297,7 @@
             <a href="#shop" class="btn btn-light" data-jump-filter="watches">Explore Watches &rarr;</a>
           </div>
           <div class="editorial-media">
-            <img src="watch 5.JPG" alt="Two-Tone Sunburst Slate Steel Watch">
+            <img src="watch-5.jpg" alt="Two-Tone Sunburst Slate Steel Watch">
           </div>
         </article>
       </div>
@@ -310,6 +313,10 @@
           </div>
 
           <div class="shop-controls">
+            <form class="catalog-search" id="catalogSearchForm" role="search">
+              <input type="search" id="catalogSearchInput" placeholder="Search fashion, PS5, watches..." aria-label="Search catalog">
+              <button type="submit" class="catalog-search-btn" id="catalogSearchBtn">Search</button>
+            </form>
             <div class="sort-wrap">
               <label for="sortSelect">Sort by</label>
               <select id="sortSelect" aria-label="Sort products">
@@ -324,13 +331,13 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter products by department">
-          <button type="button" class="filter-btn active" data-filter="all">All <span class="filter-count" data-count="all">67</span></button>
-          <button type="button" class="filter-btn" data-filter="fashion">Fashion <span class="filter-count" data-count="fashion">19</span></button>
-          <button type="button" class="filter-btn" data-filter="footwear">Footwear <span class="filter-count" data-count="footwear">11</span></button>
-          <button type="button" class="filter-btn" data-filter="bags">Bags <span class="filter-count" data-count="bags">3</span></button>
-          <button type="button" class="filter-btn" data-filter="watches">Watches &amp; Jewellery <span class="filter-count" data-count="watches">14</span></button>
-          <button type="button" class="filter-btn" data-filter="gaming">Gaming &amp; Audio <span class="filter-count" data-count="gaming">17</span></button>
-          <button type="button" class="filter-btn" data-filter="home">Home &amp; Living <span class="filter-count" data-count="home">3</span></button>
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All <span class="filter-count" data-count="all">67</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="fashion">Fashion <span class="filter-count" data-count="fashion">19</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="footwear">Footwear <span class="filter-count" data-count="footwear">11</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="bags">Bags <span class="filter-count" data-count="bags">3</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="watches">Watches &amp; Jewellery <span class="filter-count" data-count="watches">14</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="gaming">Gaming &amp; Audio <span class="filter-count" data-count="gaming">17</span></button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="home">Home &amp; Living <span class="filter-count" data-count="home">3</span></button>
         </div>
 
         <div class="catalog-status-bar">
@@ -361,7 +368,7 @@
 
         <div class="lookbook-grid">
           <button type="button" class="lookbook-card reveal" data-quick-name="Sand Stone Harrington Zip Jacket">
-            <img src="human jacket.JPG" alt="Model wearing Sand Stone Harrington Zip Jacket" loading="lazy">
+            <img src="human-jacket.jpg" alt="Model wearing Sand Stone Harrington Zip Jacket" loading="lazy">
             <div class="lookbook-caption">
               <strong>Sand Harrington Edit</strong>
               <span>&pound;58.00 &bull; Shop Look</span>
@@ -369,7 +376,7 @@
           </button>
 
           <button type="button" class="lookbook-card reveal" data-quick-name="Essential Oversized White Tee">
-            <img src="IMG_1424.JPG" alt="Model wearing Essential Oversized White Tee" loading="lazy">
+            <img src="img-1424.jpg" alt="Model wearing Essential Oversized White Tee" loading="lazy">
             <div class="lookbook-caption">
               <strong>Studio Core White Tee</strong>
               <span>&pound;16.00 &bull; Shop Look</span>
@@ -377,7 +384,7 @@
           </button>
 
           <button type="button" class="lookbook-card reveal" data-quick-name="Olive-Wash Wide-Leg Baggy Jeans">
-            <img src="human baggy.JPG" alt="Model wearing Olive-Wash Wide-Leg Baggy Jeans" loading="lazy">
+            <img src="human-baggy.jpg" alt="Model wearing Olive-Wash Wide-Leg Baggy Jeans" loading="lazy">
             <div class="lookbook-caption">
               <strong>Wide-Leg Olive Denim</strong>
               <span>&pound;42.00 &bull; Shop Look</span>
@@ -385,7 +392,7 @@
           </button>
 
           <button type="button" class="lookbook-card reveal" data-quick-name="Charcoal Fleece Tracksuit Set">
-            <img src="hoddie male.JPG" alt="Model wearing Charcoal Fleece Tracksuit Set" loading="lazy">
+            <img src="hoodie-male.jpg" alt="Model wearing Charcoal Fleece Tracksuit Set" loading="lazy">
             <div class="lookbook-caption">
               <strong>Charcoal Heavy Fleece</strong>
               <span>&pound;48.00 &bull; Shop Look</span>
@@ -393,7 +400,7 @@
           </button>
 
           <button type="button" class="lookbook-card reveal" data-quick-name="Ice-Wash Loose Carpenter Jeans">
-            <img src="IMG_1437 - Copy - Copy - Copy - Copy - Copy - Copy.JPG" alt="Model wearing Ice-Wash Loose Carpenter Jeans" loading="lazy">
+            <img src="img-1437.jpg" alt="Model wearing Ice-Wash Loose Carpenter Jeans" loading="lazy">
             <div class="lookbook-caption">
               <strong>Ice-Wash Relaxed Fit</strong>
               <span>&pound;39.00 &bull; Shop Look</span>
@@ -401,7 +408,7 @@
           </button>
 
           <button type="button" class="lookbook-card reveal" data-quick-name="Relaxed Drop-Shoulder White Tee">
-            <img src="IMG_1425.JPG" alt="Model wearing Relaxed Drop-Shoulder White Tee" loading="lazy">
+            <img src="img-1425.jpg" alt="Model wearing Relaxed Drop-Shoulder White Tee" loading="lazy">
             <div class="lookbook-caption">
               <strong>Drop-Shoulder Minimal Tee</strong>
               <span>&pound;18.00 &bull; Shop Look</span>
@@ -416,20 +423,20 @@
       <div class="container deal-grid">
         <div class="deal-showcase reveal">
           <div class="deal-image">
-            <img src="ps 1.JPG" alt="PlayStation Collector Console & Controller Bundle" id="dealMainImg">
+            <img src="ps-1.jpg" alt="PlayStation Collector Console & Controller Bundle" id="dealMainImg">
           </div>
           <div class="deal-thumbs" aria-label="Switch deal preview image">
-            <button type="button" class="deal-thumb active" data-deal-img="ps 1.JPG" aria-label="View Classic Console Trio">
-              <img src="ps 1.JPG" alt="PlayStation Collector Trio">
+            <button type="button" class="deal-thumb active" data-deal-img="ps-1.jpg" aria-label="View Classic Console Trio">
+              <img src="ps-1.jpg" alt="PlayStation Collector Trio">
             </button>
-            <button type="button" class="deal-thumb" data-deal-img="ps2.JPG" aria-label="View PS5 DualSense Bundle">
-              <img src="ps2.JPG" alt="PS5 Console Bundle">
+            <button type="button" class="deal-thumb" data-deal-img="ps-2.jpg" aria-label="View PS5 DualSense Bundle">
+              <img src="ps-2.jpg" alt="PS5 Console Bundle">
             </button>
-            <button type="button" class="deal-thumb" data-deal-img="ps 4.JPG" aria-label="View Ambient Room Setup">
-              <img src="ps 4.JPG" alt="PS5 Ambient Blue Setup">
+            <button type="button" class="deal-thumb" data-deal-img="ps-4.jpg" aria-label="View Ambient Room Setup">
+              <img src="ps-4.jpg" alt="PS5 Ambient Blue Setup">
             </button>
-            <button type="button" class="deal-thumb" data-deal-img="IMG_1537.JPG" aria-label="View Studio Setup">
-              <img src="IMG_1537.JPG" alt="PS5 Studio Setup">
+            <button type="button" class="deal-thumb" data-deal-img="img-1537.jpg" aria-label="View Studio Setup">
+              <img src="img-1537.jpg" alt="PS5 Studio Setup">
             </button>
           </div>
         </div>
@@ -470,7 +477,7 @@
     <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-media reveal">
-          <img src="ASRC8410.PNG" alt="Nicky Store LTD Official Brand Banner">
+          <img src="logo.png" alt="Nicky Store LTD Official Brand Banner">
         </div>
         <div class="about-copy reveal">
           <span class="eyebrow">About Nicky Store LTD</span>
@@ -578,7 +585,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="ASRC8410.PNG" alt="Nicky Store LTD" width="170">
+        <img src="logo.png" alt="Nicky Store LTD" width="170">
         <p>Your trusted destination for fashion, footwear, luxury bags, watches, jewellery, gaming, and home essentials. Shop Smart, Live Better.</p>
       </div>
       <div>
@@ -598,7 +605,8 @@
           <li><a href="#shop" data-jump-filter="footwear">Sneakers &amp; Heels</a></li>
           <li><a href="#shop" data-jump-filter="bags">Luxury Bags</a></li>
           <li><a href="#shop" data-jump-filter="watches">Watches &amp; Jewellery</a></li>
-          <li><a href="#shop" data-jump-filter="gaming">Gaming &amp; Home Tech</a></li>
+          <li><a href="#shop" data-jump-filter="gaming">Gaming &amp; Audio</a></li>
+          <li><a href="#shop" data-jump-filter="home">Home &amp; Living</a></li>
         </ul>
       </div>
       <div>
@@ -623,7 +631,7 @@
       <div class="qv-body">
         <div class="qv-media">
           <span class="qv-badge" id="qvBadge" hidden></span>
-          <img src="" alt="" id="qvImg">
+          <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" id="qvImg">
         </div>
         <div class="qv-info">
           <span class="product-cat" id="qvCategory"></span>
@@ -653,7 +661,8 @@
           </div>
 
           <div class="qv-actions">
-            <button type="button" class="btn btn-primary full-width" id="qvAddBtn">Add to Bag</button>
+            <button type="button" class="btn btn-primary" id="qvAddBtn">Add to Bag</button>
+            <button type="button" class="btn btn-dark" id="qvOrderBtn">Order Now</button>
             <button type="button" class="btn btn-outline" id="qvWishBtn">Save</button>
           </div>
         </div>
@@ -708,7 +717,7 @@
         <div class="cart-grand-total"><span>Total</span><strong id="cartTotal">&pound;0.00</strong></div>
       </div>
 
-      <button type="button" class="btn btn-primary full-width" id="checkoutBtn">Proceed to Checkout &rarr;</button>
+      <button type="button" class="btn btn-primary full-width" id="checkoutBtn">Order &amp; Checkout &rarr;</button>
     </div>
   </aside>
 
@@ -720,6 +729,7 @@
         <span class="eyebrow">Secure Checkout</span>
         <h2 id="checkoutTitle">Complete Your Nicky Store LTD Order</h2>
         <p class="checkout-sub">Order total: <strong id="checkoutSummaryTotal">&pound;0.00</strong> (<span id="checkoutSummaryItems">0 items</span>)</p>
+        <div class="checkout-items-preview" id="checkoutItemsPreview"></div>
         <form id="checkoutForm" class="checkout-form">
           <input type="text" id="chkName" placeholder="Full Name" required>
           <input type="email" id="chkEmail" placeholder="Email for Receipt & Tracking" required>
@@ -727,12 +737,12 @@
           <div class="form-row">
             <input type="text" id="chkCity" placeholder="City" required>
             <select id="chkMethod" aria-label="Payment method">
-              <option value="Card">Debit / Credit Card</option>
-              <option value="ApplePay">Apple Pay / Google Pay</option>
-              <option value="PayPal">PayPal Express</option>
+              <option value="Debit / Credit Card">Debit / Credit Card</option>
+              <option value="Apple Pay / Google Pay">Apple Pay / Google Pay</option>
+              <option value="PayPal Express">PayPal Express</option>
             </select>
           </div>
-          <button type="submit" class="btn btn-primary full-width">Confirm &amp; Pay &rarr;</button>
+          <button type="submit" class="btn btn-primary full-width" id="checkoutConfirmBtn">Place Order Now &rarr;</button>
         </form>
       </div>
       <div id="checkoutSuccessView" class="checkout-success" hidden>
@@ -740,6 +750,7 @@
         <h2>Order Confirmed!</h2>
         <p>Thank you for shopping with <strong>Nicky Store LTD</strong>.</p>
         <p class="order-ref">Order Reference: <strong id="orderRefCode">#NSL-2026-0001</strong></p>
+        <div class="order-receipt-details" id="orderReceiptDetails"></div>
         <p class="muted-note">A confirmation summary has been prepared for your delivery.</p>
         <button type="button" class="btn btn-primary full-width" id="doneCheckoutBtn">Continue Shopping</button>
       </div>
